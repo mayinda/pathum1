@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Micro Jobs – HireTalents</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">HireTalents</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="find-talent.html">Find Talent</a></li>
+    <li><a href="influencers.html">Influencers</a></li>
+    <li><a href="micro-jobs.html" class="active-link">Micro Jobs</a></li>
+    <li><a href="templates.html">Templates</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="login.html" class="btn btn-ghost">Log In</a>
+    <a href="signup.html" class="btn btn-primary">Join Free</a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="pg" style="width:500px;height:500px;background:#43e97b;top:-100px;left:-100px;"></div>
+  <div class="pg" style="width:400px;height:400px;background:#6c63ff;bottom:-100px;right:-50px;"></div>
+  <div class="section-label">Quick Gigs</div>
+  <h1>Browse <span style="background:linear-gradient(135deg,#43e97b,#38f9d7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Micro Jobs</span></h1>
+  <p>Complete small tasks, earn money instantly. Thousands of jobs updated daily from around the world.</p>
+</div>
+
+<section>
+  <div class="filters-bar">
+    <div class="filter-group">
+      <label>Category</label>
+      <select><option>All</option><option>Social Media</option><option>Data Entry</option><option>Translation</option><option>Testing</option><option>Surveys</option></select>
+    </div>
+    <div class="filter-group">
+      <label>Pay Range</label>
+      <select><option>Any Pay</option><option>$0.10–$1</option><option>$1–$5</option><option>$5–$20</option><option>$20+</option></select>
+    </div>
+    <div class="filter-group">
+      <label>Duration</label>
+      <select><option>Any</option><option>Under 5 min</option><option>5–15 min</option><option>15–30 min</option><option>30+ min</option></select>
+    </div>
+    <div style="margin-left:auto">
+      <button class="btn btn-success" onclick="showToast('Filters applied!')">Filter Jobs</button>
+    </div>
+  </div>
+
+  <div class="jobs-grid">
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">📸</div><span class="job-badge hot">🔥 Hot</span></div><div class="job-title">Follow & Engage on Instagram</div><div class="job-desc">Follow an account, like 3 posts, and leave a genuine comment. Takes about 3 minutes to complete.</div><div class="job-footer"><div class="job-pay">$0.50</div><div class="job-meta">⏱ ~3 min · 500 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">🎵</div><span class="job-badge new">✨ New</span></div><div class="job-title">TikTok Video Engagement</div><div class="job-desc">Watch a TikTok video, like it, follow the account, and share with one friend. Simple and quick.</div><div class="job-footer"><div class="job-pay">$0.75</div><div class="job-meta">⏱ ~5 min · 300 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">🐦</div><span class="job-badge featured">⭐ Featured</span></div><div class="job-title">Retweet & Reply on Twitter/X</div><div class="job-desc">Retweet a post and leave a thoughtful reply with at least 10 words. Genuine engagement only.</div><div class="job-footer"><div class="job-pay">$0.40</div><div class="job-meta">⏱ ~2 min · 1000 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">🎥</div><span class="job-badge hot">🔥 Hot</span></div><div class="job-title">YouTube Watch & Subscribe</div><div class="job-desc">Watch a YouTube video for at least 60 seconds, like it, and subscribe to the channel.</div><div class="job-footer"><div class="job-pay">$0.60</div><div class="job-meta">⏱ ~2 min · 800 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">📝</div><span class="job-badge new">✨ New</span></div><div class="job-title">Write a Product Review</div><div class="job-desc">Write an honest 50+ word review for a product you've used. Must be genuine and detailed.</div><div class="job-footer"><div class="job-pay">$2.00</div><div class="job-meta">⏱ ~15 min · 150 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">🔍</div><span class="job-badge featured">⭐ Featured</span></div><div class="job-title">App Download & Rate</div><div class="job-desc">Download a mobile app, use it for 5 minutes, and leave a genuine star rating on the app store.</div><div class="job-footer"><div class="job-pay">$1.50</div><div class="job-meta">⏱ ~10 min · 250 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">📊</div><span class="job-badge new">✨ New</span></div><div class="job-title">Complete a Short Survey</div><div class="job-desc">Answer 10 questions about your online shopping habits. Takes about 8 minutes. USD payout.</div><div class="job-footer"><div class="job-pay">$1.25</div><div class="job-meta">⏱ ~8 min · 400 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">🌐</div><span class="job-badge hot">🔥 Hot</span></div><div class="job-title">Visit & Browse a Website</div><div class="job-desc">Visit a website, browse for at least 2 minutes and visit 3+ pages. Easy and quick to complete.</div><div class="job-footer"><div class="job-pay">$0.30</div><div class="job-meta">⏱ ~3 min · 2000 slots left</div></div></div>
+    <div class="job-card reveal"><div class="job-card-top"><div class="job-icon">✈️</div><span class="job-badge featured">⭐ Featured</span></div><div class="job-title">Join Telegram Channel</div><div class="job-desc">Join a Telegram channel and stay for at least 7 days. Stay active to qualify for payment.</div><div class="job-footer"><div class="job-pay">$0.80</div><div class="job-meta">⏱ ~2 min · 600 slots left</div></div></div>
+  </div>
+
+  <div style="text-align:center;margin-top:3rem;">
+    <button class="btn btn-ghost btn-lg" onclick="showToast('Loading more jobs…')">Load More Jobs</button>
+  </div>
+</section>
+
+<div class="cta-wrap">
+  <div class="cta-inner">
+    <div class="section-label" style="text-align:center;">Earn While You Sleep</div>
+    <h2>Post Your Own Micro Job</h2>
+    <p>Grow your social presence or business by posting tasks. Pay only for completed, verified work.</p>
+    <div class="cta-actions"><a href="signup.html" class="btn btn-success btn-lg">💼 Post a Job Now</a><a href="templates.html" class="btn btn-ghost btn-lg">Use Templates →</a></div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo" style="display:inline-block;margin-bottom:0.5rem;">HireTalents</a><p>A remote jobs marketplace connecting people globally through small gigs, talents, and influencer opportunities.</p></div>
+    <div class="footer-col"><h4>Platform</h4><a href="find-talent.html">Browse Talents</a><a href="influencers.html">Influencer Network</a><a href="micro-jobs.html">Micro Jobs</a><a href="templates.html">Job Templates</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="#">About Us</a><a href="#">Blog</a><a href="#">Careers</a><a href="#">Contact</a></div>
+    <div class="footer-col"><h4>Account</h4><a href="login.html">Log In</a><a href="signup.html">Sign Up</a><a href="pricing.html">Pricing</a><a href="#">Help Center</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 HireTalents · All rights reserved.</span>
+    <div class="social-links"><a href="#" class="social-link">𝕏</a><a href="#" class="social-link">in</a><a href="#" class="social-link">f</a></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

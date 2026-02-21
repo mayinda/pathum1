@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Log In - HireTalents</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:100px 5% 60px}
+.auth-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:2.5rem;width:100%;max-width:440px;position:relative;z-index:1}
+.social-auth{display:flex;gap:.75rem}
+.social-auth-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.65rem 1rem;background:var(--surface2);border:1px solid var(--border);border-radius:10px;color:var(--text);font-size:.85rem;font-weight:500;cursor:pointer;transition:border-color .2s;text-decoration:none}
+.social-auth-btn:hover{border-color:var(--accent)}
+.divider-text{display:flex;align-items:center;gap:1rem;margin:1.25rem 0;color:var(--muted);font-size:.82rem}
+.divider-text::before,.divider-text::after{content:"";flex:1;height:1px;background:var(--border)}
+</style>
+</head>
+<body>
+<div style="position:relative;overflow:hidden;">
+  <div class="hero-glow" style="width:500px;height:500px;background:var(--accent);top:-100px;left:-100px;"></div>
+  <div class="hero-glow" style="width:400px;height:400px;background:var(--accent2);bottom:-100px;right:-100px;"></div>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div style="text-align:center;margin-bottom:1.5rem;"><a href="index.html" style="font-family:Syne,sans-serif;font-weight:800;font-size:1.5rem;background:linear-gradient(135deg,#6c63ff,#ff6584);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-decoration:none;">HireTalents</a></div>
+      <div style="font-family:Syne,sans-serif;font-weight:800;font-size:1.8rem;margin-bottom:.4rem;text-align:center;">Welcome back</div>
+      <div style="color:var(--muted);font-size:.9rem;text-align:center;margin-bottom:2rem;">Log in to your account to continue</div>
+      <div class="social-auth">
+        <a href="#" class="social-auth-btn">Google</a>
+        <a href="#" class="social-auth-btn">Facebook</a>
+      </div>
+      <div class="divider-text">or continue with email</div>
+      <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="you@example.com"></div>
+      <div class="form-group"><label class="form-label" style="display:flex;justify-content:space-between;"><span>Password</span><a href="#" style="color:var(--accent);font-size:.8rem;font-weight:500;text-decoration:none;">Forgot password?</a></label><input class="form-input" type="password" placeholder="password"></div>
+      <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:1.5rem;"><input type="checkbox" id="remember" style="accent-color:var(--accent);width:16px;height:16px;cursor:pointer;"><label for="remember" style="font-size:.85rem;color:var(--muted);cursor:pointer;">Remember me</label></div>
+      <button onclick="location.href='index.html'" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Log In</button>
+      <div style="text-align:center;margin-top:1.5rem;font-size:.85rem;color:var(--muted);">No account? <a href="signup.html" style="color:var(--accent);text-decoration:none;font-weight:600;">Sign up free</a></div>
+    </div>
+  </div>
+</div>
+<script src="components.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

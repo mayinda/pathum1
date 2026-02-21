@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HireTalents – Remote Jobs, Talents & Influencers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Hero -->
+<div style="position:relative;overflow:hidden;">
+<section class="page-hero" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:130px;">
+  <div class="hero-glow" style="width:600px;height:600px;background:var(--accent);top:-100px;left:-100px;"></div>
+  <div class="hero-glow" style="width:500px;height:500px;background:var(--accent2);bottom:-100px;right:-50px;"></div>
+  <div class="hero-glow" style="width:400px;height:400px;background:var(--accent3);top:40%;left:50%;transform:translateX(-50%);"></div>
+  <div class="floating-avatars">
+    <div class="float-av" style="width:64px;height:64px;font-size:1.1rem;background:linear-gradient(135deg,#6c63ff,#ff6584);top:18%;left:8%;animation-duration:6s;">HN</div>
+    <div class="float-av" style="width:48px;height:48px;background:linear-gradient(135deg,#43e97b,#38f9d7);top:28%;right:10%;animation-duration:7s;animation-delay:1s;">CL</div>
+    <div class="float-av" style="width:56px;height:56px;background:linear-gradient(135deg,#f7971e,#ffd200);bottom:30%;left:12%;animation-duration:8s;animation-delay:2s;">MR</div>
+    <div class="float-av" style="width:44px;height:44px;background:linear-gradient(135deg,#ff6584,#ff8e53);bottom:25%;right:14%;animation-duration:5.5s;animation-delay:.5s;">AK</div>
+    <div class="float-av" style="width:52px;height:52px;background:linear-gradient(135deg,#a18cd1,#fbc2eb);top:55%;left:6%;animation-duration:6.5s;animation-delay:1.5s;">JD</div>
+    <div class="float-av" style="width:40px;height:40px;background:linear-gradient(135deg,#30cfd0,#330867);top:60%;right:8%;animation-duration:7.5s;animation-delay:3s;">SL</div>
+  </div>
+  <div style="display:inline-flex;align-items:center;gap:.5rem;background:rgba(108,99,255,.12);border:1px solid rgba(108,99,255,.3);color:#a09fff;border-radius:100px;padding:.35rem 1rem;font-size:.8rem;font-weight:500;margin-bottom:2rem;animation:fadeUp .6s ease both;">
+    <span style="width:6px;height:6px;background:var(--accent3);border-radius:50%;animation:pulse 2s infinite;display:inline-block;"></span>
+    🌍 Work from anywhere &bull; 50,000+ active talents
+  </div>
+  <h1 style="font-family:'Syne',sans-serif;font-size:clamp(2.8rem,6vw,5.5rem);font-weight:800;line-height:1.05;letter-spacing:-2px;max-width:900px;animation:fadeUp .7s .1s ease both;">
+    The Global Platform for<br><span style="background:linear-gradient(135deg,#6c63ff 0%,#ff6584 50%,#f7971e 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Talents &amp; Influencers</span>
+  </h1>
+  <p style="margin-top:1.5rem;font-size:1.1rem;color:var(--muted);max-width:560px;line-height:1.7;animation:fadeUp .7s .2s ease both;">Discover skilled professionals, micro-job opportunities, and influencers — all in one vibrant remote marketplace.</p>
+  <div class="search-bar" style="margin-top:2rem;animation:fadeUp .7s .3s ease both;"><span style="color:var(--muted);">🔍</span><input type="text" placeholder="Search for talents, influencers, or jobs…"><button onclick="location.href='find-talent.html'">Search</button></div>
+  <div style="display:flex;gap:1rem;margin-top:2.5rem;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .35s ease both;">
+    <a href="signup.html" class="btn btn-primary btn-lg">🚀 Get Started Free</a>
+    <a href="find-talent.html" class="btn btn-ghost btn-lg">Browse Talents →</a>
+  </div>
+  <div style="display:flex;gap:3rem;margin-top:4rem;animation:fadeUp .7s .4s ease both;flex-wrap:wrap;justify-content:center;">
+    <div style="text-align:center;"><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;">50K+</div><div style="font-size:.8rem;color:var(--muted);margin-top:.2rem;">Active Talents</div></div>
+    <div style="text-align:center;"><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;">120K+</div><div style="font-size:.8rem;color:var(--muted);margin-top:.2rem;">Jobs Completed</div></div>
+    <div style="text-align:center;"><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;">180+</div><div style="font-size:.8rem;color:var(--muted);margin-top:.2rem;">Countries</div></div>
+    <div style="text-align:center;"><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;">4.8★</div><div style="font-size:.8rem;color:var(--muted);margin-top:.2rem;">Avg Rating</div></div>
+  </div>
+</section>
+</div>
+
+<div class="divider"></div>
+
+<!-- Categories -->
+<div style="background:linear-gradient(180deg,transparent,var(--surface) 20%,var(--surface) 80%,transparent);padding:80px 0;">
+  <div style="text-align:center;padding:0 5%;margin-bottom:2rem;"><div class="section-label">Explore by Category</div><h2>Find the right talent, <span style="color:var(--accent)">fast</span></h2></div>
+  <div class="category-scroll" style="padding-left:5%;padding-right:5%;">
+    <div class="cat-pill active" onclick="location.href='find-talent.html'">✨ All</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">🎨 Design</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">💻 Development</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">📱 Social Media</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">✍️ Writing</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">📸 Photography</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">🎬 Video &amp; Film</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">📊 Marketing</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">🎵 Music &amp; Audio</div>
+    <div class="cat-pill" onclick="location.href='find-talent.html'">🤖 AI &amp; Data</div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- Featured Talents -->
+<section>
+  <div class="section-header">
+    <div><div class="section-label">Top Professionals</div><h2>Featured Talents</h2><p class="section-desc">Find the perfect professional for your project.</p></div>
+    <a href="find-talent.html" class="btn btn-ghost">View all →</a>
+  </div>
+  <div class="talent-grid">
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#6c63ff,#ff6584);">HN</div></div><div class="talent-name">Hegemony N.</div><div class="talent-role">UI/UX Designer</div><div class="talent-skills"><span class="skill-tag">Figma</span><span class="skill-tag">Branding</span></div><div class="talent-footer"><div class="talent-rate">$45<span>/hr</span></div><div class="talent-stars">⭐ 4.9</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">CL</div></div><div class="talent-name">Christopher L.</div><div class="talent-role">Full-Stack Dev</div><div class="talent-skills"><span class="skill-tag">React</span><span class="skill-tag">Node.js</span></div><div class="talent-footer"><div class="talent-rate">$65<span>/hr</span></div><div class="talent-stars">⭐ 5.0</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#f7971e,#ffd200);">MR</div></div><div class="talent-name">Maria R.</div><div class="talent-role">Content &amp; SEO</div><div class="talent-skills"><span class="skill-tag">SEO</span><span class="skill-tag">Blog</span></div><div class="talent-footer"><div class="talent-rate">$30<span>/hr</span></div><div class="talent-stars">⭐ 4.8</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#ff6584,#ff8e53);">AK</div></div><div class="talent-name">Aiko K.</div><div class="talent-role">Video Editor</div><div class="talent-skills"><span class="skill-tag">Premiere</span><span class="skill-tag">3D</span></div><div class="talent-footer"><div class="talent-rate">$55<span>/hr</span></div><div class="talent-stars">⭐ 4.9</div></div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- Influencers preview -->
+<section>
+  <div class="section-header">
+    <div><div class="section-label">Influencer Network</div><h2>Top Influencers</h2><p class="section-desc">Find the perfect fit for your brand campaigns.</p></div>
+    <a href="influencers.html" class="btn btn-ghost">Browse all →</a>
+  </div>
+  <div class="influencer-grid">
+    <div class="influencer-card reveal"><div class="inf-cover" style="background:linear-gradient(135deg,#6c63ff,#ff6584);"></div><div class="inf-body"><div class="inf-avatar-wrap"><div class="inf-avatar" style="background:linear-gradient(135deg,#6c63ff,#ff6584);">LA</div></div><div class="inf-name">Luna A.</div><div class="inf-handle">@lunaaesthetic · Instagram</div><div class="inf-stats"><div class="inf-stat"><div class="inf-stat-num">280K</div><div class="inf-stat-label">Followers</div></div><div class="inf-stat"><div class="inf-stat-num">5.2%</div><div class="inf-stat-label">Eng.</div></div></div></div></div>
+    <div class="influencer-card reveal"><div class="inf-cover" style="background:linear-gradient(135deg,#43e97b,#38f9d7);"></div><div class="inf-body"><div class="inf-avatar-wrap"><div class="inf-avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">TK</div></div><div class="inf-name">Tech Kevin</div><div class="inf-handle">@techkevin · YouTube</div><div class="inf-stats"><div class="inf-stat"><div class="inf-stat-num">1.2M</div><div class="inf-stat-label">Subs</div></div><div class="inf-stat"><div class="inf-stat-num">3.8%</div><div class="inf-stat-label">Eng.</div></div></div></div></div>
+    <div class="influencer-card reveal"><div class="inf-cover" style="background:linear-gradient(135deg,#f7971e,#ffd200);"></div><div class="inf-body"><div class="inf-avatar-wrap"><div class="inf-avatar" style="background:linear-gradient(135deg,#f7971e,#ffd200);">FG</div></div><div class="inf-name">Foodie Grace</div><div class="inf-handle">@foodiegrace · TikTok</div><div class="inf-stats"><div class="inf-stat"><div class="inf-stat-num">540K</div><div class="inf-stat-label">Followers</div></div><div class="inf-stat"><div class="inf-stat-num">7.1%</div><div class="inf-stat-label">Eng.</div></div></div></div></div>
+    <div class="influencer-card reveal"><div class="inf-cover" style="background:linear-gradient(135deg,#ff6584,#ff8e53);"></div><div class="inf-body"><div class="inf-avatar-wrap"><div class="inf-avatar" style="background:linear-gradient(135deg,#ff6584,#ff8e53);">FS</div></div><div class="inf-name">Fit Sara</div><div class="inf-handle">@fitsara · Instagram</div><div class="inf-stats"><div class="inf-stat"><div class="inf-stat-num">890K</div><div class="inf-stat-label">Followers</div></div><div class="inf-stat"><div class="inf-stat-num">4.5%</div><div class="inf-stat-label">Eng.</div></div></div></div></div>
+    <div class="influencer-card reveal"><div class="inf-cover" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);"></div><div class="inf-body"><div class="inf-avatar-wrap"><div class="inf-avatar" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);">DC</div></div><div class="inf-name">Dev Carlos</div><div class="inf-handle">@devcarlos · Twitter</div><div class="inf-stats"><div class="inf-stat"><div class="inf-stat-num">320K</div><div class="inf-stat-label">Followers</div></div><div class="inf-stat"><div class="inf-stat-num">2.9%</div><div class="inf-stat-label">Eng.</div></div></div></div></div>
+  </div>
+</section>
+
+<!-- How it Works -->
+<div class="how-wrap">
+  <div class="how-inner">
+    <div style="text-align:center;"><div class="section-label">Simple Process</div><h2>How HireTalents Works</h2><p class="section-desc" style="margin:1rem auto 0;">Get started in minutes.</p></div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">1</div><h3>Create Account</h3><p>Sign up free in 60 seconds.</p></div>
+      <div class="step reveal"><div class="step-num" style="background:linear-gradient(135deg,#ff6584,#ff8e53);">2</div><h3>Post or Browse</h3><p>Post a gig or explore thousands of talents.</p></div>
+      <div class="step reveal"><div class="step-num" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">3</div><h3>Collaborate</h3><p>Work with our secure escrow payment.</p></div>
+      <div class="step reveal"><div class="step-num" style="background:linear-gradient(135deg,#f7971e,#ffd200);">4</div><h3>Grow</h3><p>Scale your business globally.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-wrap">
+  <div class="cta-inner">
+    <div class="section-label">Get Started Today</div>
+    <h2>Join 50,000+ Talents &amp; Businesses</h2>
+    <p>HireTalents is your ultimate remote marketplace. Free to join and easy to use.</p>
+    <div class="cta-actions">
+      <a href="signup.html" class="btn btn-primary btn-lg">🚀 Create Free Account</a>
+      <a href="microjobs.html" class="btn btn-ghost btn-lg">Post a Job</a>
+    </div>
+  </div>
+</div>
+
+<script src="components.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

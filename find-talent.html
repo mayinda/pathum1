@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Find Talent – HireTalents</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="page-hero" style="padding-bottom:40px;">
+  <div class="hero-glow" style="width:500px;height:500px;background:var(--accent);top:-80px;right:-80px;opacity:.12;"></div>
+  <div class="section-label">Discover Professionals</div>
+  <h1 style="font-family:'Syne',sans-serif;font-size:clamp(2.4rem,5vw,4rem);font-weight:800;line-height:1.1;letter-spacing:-1.5px;max-width:700px;animation:fadeUp .6s ease both;">
+    Find the World's Best <span style="background:linear-gradient(135deg,#6c63ff,#9a7fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Remote Talents</span>
+  </h1>
+  <p style="margin-top:1rem;color:var(--muted);font-size:1rem;max-width:500px;animation:fadeUp .6s .1s ease both;">Browse 50,000+ skilled professionals across dozens of categories. Filter by skill, rate, and rating.</p>
+
+  <!-- Filters -->
+  <div style="display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap;align-items:center;animation:fadeUp .6s .2s ease both;">
+    <div class="search-bar" style="max-width:380px;margin-top:0;"><span style="color:var(--muted);">🔍</span><input type="text" placeholder="Search by skill or name…"><button>Search</button></div>
+    <select class="form-input" style="width:auto;padding:.6rem 1rem;cursor:pointer;">
+      <option>All Categories</option>
+      <option>Design</option>
+      <option>Development</option>
+      <option>Writing</option>
+      <option>Marketing</option>
+      <option>Video & Film</option>
+      <option>Music & Audio</option>
+    </select>
+    <select class="form-input" style="width:auto;padding:.6rem 1rem;cursor:pointer;">
+      <option>Any Rate</option>
+      <option>Under $20/hr</option>
+      <option>$20–$50/hr</option>
+      <option>$50–$100/hr</option>
+      <option>$100+/hr</option>
+    </select>
+    <select class="form-input" style="width:auto;padding:.6rem 1rem;cursor:pointer;">
+      <option>Top Rated</option>
+      <option>Newest</option>
+      <option>Most Jobs</option>
+      <option>Lowest Rate</option>
+    </select>
+  </div>
+
+  <!-- Category pills -->
+  <div class="category-scroll" style="margin-top:1.5rem;animation:fadeUp .6s .3s ease both;">
+    <div class="cat-pill active">✨ All</div>
+    <div class="cat-pill">🎨 Design</div>
+    <div class="cat-pill">💻 Development</div>
+    <div class="cat-pill">📱 Social Media</div>
+    <div class="cat-pill">✍️ Writing</div>
+    <div class="cat-pill">📸 Photography</div>
+    <div class="cat-pill">🎬 Video &amp; Film</div>
+    <div class="cat-pill">📊 Marketing</div>
+    <div class="cat-pill">🎵 Music &amp; Audio</div>
+    <div class="cat-pill">🤖 AI &amp; Data</div>
+    <div class="cat-pill">💬 Translation</div>
+    <div class="cat-pill">📈 Business</div>
+  </div>
+</section>
+
+<section style="padding-top:20px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
+    <p style="color:var(--muted);font-size:.9rem;">Showing <strong style="color:var(--text);">50,248</strong> talents</p>
+    <div style="display:flex;gap:.5rem;">
+      <button class="btn btn-ghost" style="padding:.4rem .9rem;font-size:.8rem;">⊞ Grid</button>
+      <button class="btn btn-ghost" style="padding:.4rem .9rem;font-size:.8rem;">≡ List</button>
+    </div>
+  </div>
+
+  <div class="talent-grid">
+    <!-- 12 talent cards -->
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#6c63ff,#ff6584);">HN</div></div><div class="talent-name">Hegemony N.</div><div class="talent-role">UI/UX Designer &amp; Brand Strategist</div><div class="talent-skills"><span class="skill-tag">Figma</span><span class="skill-tag">Branding</span><span class="skill-tag">UX Research</span></div><div class="talent-footer"><div class="talent-rate">$45<span>/hr</span></div><div class="talent-stars">⭐ 4.9 (128)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">CL</div></div><div class="talent-name">Christopher L.</div><div class="talent-role">Full-Stack Developer</div><div class="talent-skills"><span class="skill-tag">React</span><span class="skill-tag">Node.js</span><span class="skill-tag">PostgreSQL</span></div><div class="talent-footer"><div class="talent-rate">$65<span>/hr</span></div><div class="talent-stars">⭐ 5.0 (204)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#f7971e,#ffd200);">MR</div></div><div class="talent-name">Maria R.</div><div class="talent-role">Content Writer &amp; SEO Specialist</div><div class="talent-skills"><span class="skill-tag">Copywriting</span><span class="skill-tag">SEO</span><span class="skill-tag">Blog</span></div><div class="talent-footer"><div class="talent-rate">$30<span>/hr</span></div><div class="talent-stars">⭐ 4.8 (97)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#ff6584,#ff8e53);">AK</div></div><div class="talent-name">Aiko K.</div><div class="talent-role">Video Editor &amp; Motion Designer</div><div class="talent-skills"><span class="skill-tag">After Effects</span><span class="skill-tag">Premiere</span><span class="skill-tag">3D</span></div><div class="talent-footer"><div class="talent-rate">$55<span>/hr</span></div><div class="talent-stars">⭐ 4.9 (76)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);">JD</div></div><div class="talent-name">James D.</div><div class="talent-role">Data Scientist &amp; ML Engineer</div><div class="talent-skills"><span class="skill-tag">Python</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">NLP</span></div><div class="talent-footer"><div class="talent-rate">$80<span>/hr</span></div><div class="talent-stars">⭐ 4.9 (52)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#30cfd0,#330867);">SL</div></div><div class="talent-name">Sofia L.</div><div class="talent-role">Social Media Manager</div><div class="talent-skills"><span class="skill-tag">Instagram</span><span class="skill-tag">TikTok</span><span class="skill-tag">Analytics</span></div><div class="talent-footer"><div class="talent-rate">$35<span>/hr</span></div><div class="talent-stars">⭐ 4.8 (143)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#f953c6,#b91d73);">PR</div></div><div class="talent-name">Priya R.</div><div class="talent-role">Brand Illustrator</div><div class="talent-skills"><span class="skill-tag">Illustration</span><span class="skill-tag">Procreate</span><span class="skill-tag">Adobe</span></div><div class="talent-footer"><div class="talent-rate">$40<span>/hr</span></div><div class="talent-stars">⭐ 4.7 (89)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#4facfe,#00f2fe);">TM</div></div><div class="talent-name">Thomas M.</div><div class="talent-role">WordPress &amp; WooCommerce Dev</div><div class="talent-skills"><span class="skill-tag">WordPress</span><span class="skill-tag">PHP</span><span class="skill-tag">WooCommerce</span></div><div class="talent-footer"><div class="talent-rate">$38<span>/hr</span></div><div class="talent-stars">⭐ 4.8 (167)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">EK</div></div><div class="talent-name">Elena K.</div><div class="talent-role">Email Marketing Specialist</div><div class="talent-skills"><span class="skill-tag">Mailchimp</span><span class="skill-tag">Klaviyo</span><span class="skill-tag">A/B Test</span></div><div class="talent-footer"><div class="talent-rate">$42<span>/hr</span></div><div class="talent-stars">⭐ 4.9 (61)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#fa709a,#fee140);">BY</div></div><div class="talent-name">Bo Y.</div><div class="talent-role">3D Modeler &amp; AR Designer</div><div class="talent-skills"><span class="skill-tag">Blender</span><span class="skill-tag">Unity</span><span class="skill-tag">AR/VR</span></div><div class="talent-footer"><div class="talent-rate">$75<span>/hr</span></div><div class="talent-stars">⭐ 4.9 (44)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2);">NG</div></div><div class="talent-name">Nadia G.</div><div class="talent-role">Translator EN/FR/AR</div><div class="talent-skills"><span class="skill-tag">English</span><span class="skill-tag">French</span><span class="skill-tag">Arabic</span></div><div class="talent-footer"><div class="talent-rate">$25<span>/hr</span></div><div class="talent-stars">⭐ 4.8 (211)</div></div></div>
+    <div class="talent-card reveal"><div class="talent-avatar"><div class="avatar-placeholder" style="background:linear-gradient(135deg,#f7971e,#ff6584);">OA</div></div><div class="talent-name">Omar A.</div><div class="talent-role">Mobile App Developer</div><div class="talent-skills"><span class="skill-tag">Flutter</span><span class="skill-tag">React Native</span><span class="skill-tag">iOS</span></div><div class="talent-footer"><div class="talent-rate">$70<span>/hr</span></div><div class="talent-stars">⭐ 4.9 (38)</div></div></div>
+  </div>
+
+  <!-- Pagination -->
+  <div style="display:flex;justify-content:center;gap:.5rem;margin-top:3rem;flex-wrap:wrap;">
+    <button class="btn btn-ghost" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">‹</button>
+    <button class="btn btn-primary" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">1</button>
+    <button class="btn btn-ghost" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">2</button>
+    <button class="btn btn-ghost" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">3</button>
+    <button class="btn btn-ghost" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">…</button>
+    <button class="btn btn-ghost" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">48</button>
+    <button class="btn btn-ghost" style="width:40px;height:40px;padding:0;border-radius:8px;font-size:.9rem;">›</button>
+  </div>
+</section>
+
+<div class="cta-wrap">
+  <div class="cta-inner">
+    <div class="section-label">Are You a Talent?</div>
+    <h2>Get Hired Globally</h2>
+    <p>Join HireTalents and start earning. Create a profile for free and get discovered by thousands of clients worldwide.</p>
+    <div class="cta-actions">
+      <a href="signup.html" class="btn btn-primary btn-lg">Create Free Profile</a>
+      <a href="pricing.html" class="btn btn-ghost btn-lg">See Plans →</a>
+    </div>
+  </div>
+</div>
+
+<script src="components.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
